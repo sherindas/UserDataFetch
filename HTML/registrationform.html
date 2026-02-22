@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step-by-Step Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-card">
+            <h2>Enter Your Details</h2>
+            
+            <form id="stepForm">
+                <div id="stage1">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="john@example.com">
+                    </div>
+                </div>
+                <div id="stage2" style="display: none;">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="text" id="phone" placeholder="1234567890">
+                    </div>
+                    
+                    <div class="captcha-box">
+                        <div class="captcha-header">
+                            <span id="captchaQuestion"></span>
+                            <button type="button" id="refreshCaptcha" class="refresh-btn">↻</button>
+                        </div>
+                        <input type="text" id="captcha" placeholder="Enter captcha">
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

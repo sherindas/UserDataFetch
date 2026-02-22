@@ -1,26 +1,23 @@
-// Wait for page to load
+
 document.addEventListener('DOMContentLoaded', function() {
     
-    // Get all the elements we need
+    
     const form = document.getElementById('stepForm');
     const stage2 = document.getElementById('stage2');
     const submitBtn = document.getElementById('submitBtn');
     const captchaQuestion = document.getElementById('captchaQuestion');
     const refreshBtn = document.getElementById('refreshCaptcha');
     
-    // Track the current state
+    
     let isFirstSubmit = true;
     let currentCaptchaAnswer = '';
     
-    // Function to generate random character captcha
+    
     function generateCaptcha() {
-        // Characters to use: uppercase + lowercase + numbers
-        // Removing confusing characters like O,0,1,l,I etc.
         const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
         
         let captchaText = '';
         
-        // Generate 5 random characters
         for (let i = 0; i < 5; i++) {
             let randomIndex = Math.floor(Math.random() * chars.length);
             captchaText += chars[randomIndex];

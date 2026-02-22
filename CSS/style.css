@@ -128,7 +128,6 @@ input[type="email"]:focus {
     background: #1557b0;
 }
 
-/* Animation for new field */
 #stage2 {
     animation: slideDown 0.3s ease;
 }
@@ -144,7 +143,6 @@ input[type="email"]:focus {
     }
 }
 
-/* Responsive */
 @media (max-width: 600px) {
     .form-card {
         padding: 25px 20px;
